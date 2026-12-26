@@ -1,17 +1,41 @@
-<h1 align="center">Hi, I'm Alisetty Purabh 👋</h1>
-<p align="center"><strong>Computer Science · AI & Machine Learning</strong><br>Hyderabad, India · B.Tech Class of 2027</p>
-<p align="center"><a href="https://www.linkedin.com/in/alisetty-purabh-78472333">Connect on LinkedIn</a></p>
+# Hi, I'm Purabh Alisetty! 👋
 
-I write **Python** and use **SQLite** to work with data. I'm studying computer science at Chaitanya Deemed to be University, where I specialize in AI and machine learning.
+### 🚀 AI/ML Enthusiast | Data Science | Generative AI
 
-## Questions I'm exploring
+I'm a B.Tech Computer Science Engineering student specializing in **Artificial Intelligence & Machine Learning**, currently expanding my knowledge in **Data Science, Generative AI, and Agentic AI**.
 
-| Topic | What I'm curious about |
-| :--- | :--- |
-| Data science | How much does the way we clean a dataset change the patterns we find? |
-| Language models | When does giving a model an example work better than adding more instructions? |
-| AI agents | How can an agent tell when it needs to ask a person for help? |
+I'm passionate about exploring emerging technologies, developing intelligent solutions, and transforming innovative ideas into practical applications.
 
-## Away from the keyboard
+### 💻 About Me
+
+- 🎓 B.Tech in Computer Science Engineering (AI & ML).
+- 📊 Building expertise in Data Science.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🧠 Interested in Generative AI and Agentic AI.
+- 💻 Passionate about Python programming and problem-solving.
+- 🌱 Constantly learning, experimenting, and improving my technical skills.
+- 🎯 Focused on building scalable, intelligent, and impactful solutions.
+
+### 🛠️ Technical Interests
+
+- Python Programming
+- Artificial Intelligence
+- Machine Learning
+- Data Science
+- Generative AI
+- Agentic AI
+- Deep Learning
+- Data Analytics
+
+### 🎯 My Vision
+
+To become a skilled AI Engineer, continuously explore the evolving world of technology, contribute to innovative projects, and develop intelligent solutions that solve real-world problems.
+
+### 🤝 Let's Connect
+
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/alisetty-purabh-784723332/)
+- 💻 GitHub: [purabhalisetty-cloud](https://github.com/purabhalisetty-cloud)
+
+### Away from the Keyboard
 
 I enjoy weight training, photography, and shooting videos when I travel. I speak English, Hindi, and Telugu.
